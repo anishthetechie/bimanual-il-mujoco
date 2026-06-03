@@ -1,0 +1,54 @@
+{
+  "expert_success_rate": 1.0,
+  "runs": [
+    {
+      "success_rate": 0.02,
+      "mean_final_d1": 0.24183709627104866,
+      "mean_final_d2": 0.29850724904447196,
+      "n_demos": 5,
+      "final_train_loss": 4.2360643710708246e-05
+    },
+    {
+      "success_rate": 0.02,
+      "mean_final_d1": 0.20924282270422712,
+      "mean_final_d2": 0.2425274134081827,
+      "n_demos": 10,
+      "final_train_loss": 3.8656258451131485e-05
+    },
+    {
+      "success_rate": 0.14,
+      "mean_final_d1": 0.0900535465037032,
+      "mean_final_d2": 0.09204147113164371,
+      "n_demos": 25,
+      "final_train_loss": 7.292744568743122e-05
+    },
+    {
+      "success_rate": 0.46,
+      "mean_final_d1": 0.043541978389248434,
+      "mean_final_d2": 0.070669255635944,
+      "n_demos": 50,
+      "final_train_loss": 0.0002498662197419132
+    },
+    {
+      "success_rate": 0.86,
+      "mean_final_d1": 0.03092580481767061,
+      "mean_final_d2": 0.02917985407357217,
+      "n_demos": 100,
+      "final_train_loss": 0.0001082106416967387
+    },
+    {
+      "success_rate": 0.98,
+      "mean_final_d1": 0.014382848121419545,
+      "mean_final_d2": 0.014376543003244422,
+      "n_demos": 200,
+      "final_train_loss": 0.0001596224264164145
+    },
+    {
+      "success_rate": 1.0,
+      "mean_final_d1": 0.008827399840840253,
+      "mean_final_d2": 0.009478250366800129,
+      "n_demos": 400,
+      "final_train_loss": 0.00018255501919581244
+    }
+  ]
+}
